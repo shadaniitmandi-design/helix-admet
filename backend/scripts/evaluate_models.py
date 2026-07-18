@@ -91,7 +91,8 @@ def scaffold(smiles: str) -> str:
         bond.SetStereo(Chem.BondStereo.STEREONONE)
 
     try:
-        return MurckoScaffold.MurckoScaffoldSmiles(mol=mol, includeChirality=False)
+        value = MurckoScaffold.MurckoScaffoldSmiles(mol=mol, includeChirality=False)
+        return value or Chem.MolToSmiles(mol, isomericSmiles=False)
     except RuntimeError:
         return Chem.MolToSmiles(mol, isomericSmiles=False)
 

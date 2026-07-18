@@ -106,10 +106,12 @@ EXAMPLES = [
 def _load_rdkit_stack() -> dict[str, Any]:
     try:
         import joblib
-        from rdkit import Chem, DataStructs
+        from rdkit import Chem, DataStructs, RDLogger
         from rdkit.Chem import AllChem, Crippen, Descriptors, Lipinski, rdMolDescriptors
     except Exception as exc:  # pragma: no cover - depends on local chemistry stack
         return {"available": False, "error": str(exc)}
+
+    RDLogger.DisableLog("rdApp.*")
 
     return {
         "available": True,

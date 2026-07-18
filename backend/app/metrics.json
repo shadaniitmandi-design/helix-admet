@@ -1,0 +1,85 @@
+{
+  "status": "generated",
+  "generated_at": "2026-07-18T20:34:47.456241+00:00",
+  "method": "Held-out scaffold split, Morgan fingerprint radius=2 nBits=2048, shipped XGBoost models.",
+  "split": {
+    "type": "scaffold",
+    "train_ratio": 0.8,
+    "leakage_policy": "zero shared Murcko scaffolds"
+  },
+  "endpoints": {
+    "hia": {
+      "key": "hia",
+      "label": "Human Intestinal Absorption",
+      "category": "Absorption",
+      "task": "classification",
+      "dataset_rows": 578,
+      "train_molecules": 463,
+      "test_molecules": 115,
+      "train_scaffolds": 394,
+      "test_scaffolds": 9,
+      "scaffold_overlap": 0,
+      "roc_auc": 0.8175,
+      "auprc": 0.9655,
+      "accuracy": 0.913
+    },
+    "bbb": {
+      "key": "bbb",
+      "label": "Blood-Brain Barrier",
+      "category": "Distribution",
+      "task": "classification",
+      "dataset_rows": 1975,
+      "train_molecules": 1572,
+      "test_molecules": 403,
+      "train_scaffolds": 1105,
+      "test_scaffolds": 14,
+      "scaffold_overlap": 0,
+      "roc_auc": 0.8823,
+      "auprc": 0.955,
+      "accuracy": 0.8238
+    },
+    "cyp2d6": {
+      "key": "cyp2d6",
+      "label": "CYP2D6 Inhibition",
+      "category": "Metabolism",
+      "task": "classification",
+      "dataset_rows": 13130,
+      "train_molecules": 10500,
+      "test_molecules": 2630,
+      "train_scaffolds": 7886,
+      "test_scaffolds": 158,
+      "scaffold_overlap": 0,
+      "roc_auc": 0.8743,
+      "auprc": 0.6836,
+      "accuracy": 0.8859
+    },
+    "solubility": {
+      "key": "solubility",
+      "label": "Aqueous Solubility",
+      "category": "Absorption",
+      "task": "regression",
+      "dataset_rows": 9980,
+      "train_molecules": 7985,
+      "test_molecules": 1995,
+      "train_scaffolds": 4817,
+      "test_scaffolds": 3,
+      "scaffold_overlap": 0,
+      "rmse": 1.6805,
+      "r2": 0.3584
+    },
+    "vdss": {
+      "key": "vdss",
+      "label": "Steady-State Volume",
+      "category": "Distribution",
+      "task": "regression",
+      "dataset_rows": 1111,
+      "train_molecules": 889,
+      "test_molecules": 222,
+      "train_scaffolds": 776,
+      "test_scaffolds": 27,
+      "scaffold_overlap": 0,
+      "rmse": 7.0829,
+      "r2": -3.3302
+    }
+  }
+}
